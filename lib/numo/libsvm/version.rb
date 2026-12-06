@@ -3,6 +3,6 @@
 module Numo
   module Libsvm
     # The version of Numo::Libsvm you are using.
-    VERSION = '3.2.0'
+    VERSION = '3.3.0'
   end
 end

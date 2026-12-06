@@ -1,3 +1,7 @@
+# [[3.3.0](https://github.com/yoshoku/numo-libsvm/compare/v3.2.0...v3.3.0)] - 2026-12-06
+
+- Relax numo-narray-alt upper bound to < 0.13.0.
+
 # [[3.2.0](https://github.com/yoshoku/numo-libsvm/compare/v3.1.1...v3.2.0)] - 2026-07-05
 
 - Relax numo-narray-alt upper bound to < 0.12.0.
